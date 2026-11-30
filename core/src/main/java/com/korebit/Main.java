@@ -8,8 +8,8 @@ import com.badlogic.gdx.utils.viewport.FitViewport;
 import com.badlogic.gdx.utils.viewport.Viewport;
 import com.korebit.screen.ScreenGame;
 //import com.korebit.screen.ScreenScene;
-import com.korebit.screen.ScreenScene;
-import com.korebit.simple.game.ScreenMainMenu;
+import com.korebit.screen.ScreenAnimations;
+//import com.korebit.simple.game.ScreenMainMenu;
 
 /**
  * {@link com.badlogic.gdx.ApplicationListener} implementation shared by all
@@ -30,7 +30,7 @@ public class Main extends Game {
 
         font.setUseIntegerPositions(false);
         font.getData().setScale(viewport.getWorldHeight() / Gdx.graphics.getHeight());
-        setScreen(currentScreen = new ScreenScene(this)); //new ScreenMainMenu(this));
+        setScreen(currentScreen = new ScreenAnimations(this)); //new ScreenMainMenu(this));
     }
 
     @Override
