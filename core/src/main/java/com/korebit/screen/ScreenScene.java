@@ -10,7 +10,7 @@ import com.korebit.entity.WarTank;
 public class ScreenScene extends ScreenGame {
 
     private final Stage stage;
-//    private KulaActor kulaActor;
+    //    private KulaActor kulaActor;
     private final Soldier soldier;
     private final WarTank warTank;
 
